@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@android:color/white"
+    tools:context=".SeatSelectionActivity">
+
+    <!-- Tiêu đề màn hình -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Chọn ghế"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="@android:color/black"
+        android:gravity="center"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Chú thích trạng thái ghế -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginBottom="16dp">
+
+        <!-- Chú thích cho ghế Có sẵn -->
+        <View
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:background="@drawable/seat_available_background"
+            android:layout_marginEnd="4dp"/>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Có sẵn"
+            android:textColor="@android:color/black"
+            android:layout_marginEnd="16dp"/>
+
+        <!-- Chú thích cho ghế Đã chọn -->
+        <View
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:background="@drawable/seat_selected_background"
+            android:layout_marginEnd="4dp"/>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Đã chọn"
+            android:textColor="@android:color/black"
+            android:layout_marginEnd="16dp"/>
+
+        <!-- Chú thích cho ghế Đã đặt -->
+        <View
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:background="@drawable/seat_occupied_background"
+            android:layout_marginEnd="4dp"/>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Đã đặt"
+            android:textColor="@android:color/black"
+            android:layout_marginEnd="16dp"/>
+    </LinearLayout>
+
+    <!-- RecyclerView hiển thị sơ đồ ghế -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerViewSeats"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:padding="8dp"
+        android:background="#f5f5f5"/>
+
+    <!-- TextView hiển thị các ghế đã chọn -->
+    <TextView
+        android:id="@+id/textViewSelectedSeats"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="Ghế đã chọn: Không có"
+        android:textSize="16sp"
+        android:textColor="@android:color/black"/>
+
+    <!-- Nút xác nhận -->
+
+    <Button
+        android:id="@+id/buttonConfirmSelection"
+        android:layout_width="376dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:backgroundTint="#4CAF50"
+        android:text="Xác nhận chọn ghế"
+        android:textColor="@android:color/white" />
+
+    <Button
+        android:id="@+id/button2"
+        android:layout_width="378dp"
+        android:layout_height="wrap_content"
+        android:text="Quay Lại" />
+
+</LinearLayout>
+

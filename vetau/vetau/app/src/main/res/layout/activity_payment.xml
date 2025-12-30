@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F5F5F5"
+    android:padding="20dp"
+    tools:context=".PaymentActivity"> <!-- Đã cập nhật context sang PaymentActivity -->
+
+    <!-- Tiêu đề màn hình -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Thanh toán"
+        android:textSize="30sp"
+        android:textStyle="bold"
+        android:textColor="#333333"
+        android:gravity="center"
+        android:layout_marginBottom="30dp"
+        android:paddingTop="10dp"
+        android:paddingBottom="10dp"/>
+
+    <!-- Tóm tắt đơn hàng - Sử dụng CardView để tạo hiệu ứng nổi bật -->
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:cardCornerRadius="12dp"
+        app:cardElevation="6dp"
+        android:layout_marginBottom="25dp"
+        android:backgroundTint="@android:color/white">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Chi tiết đơn hàng:"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="#333333"
+                android:layout_marginBottom="12dp"/>
+
+            <TextView
+                android:id="@+id/tvTrainRoute"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Tàu: [Tên tàu] ([Ga đi] - [Ga đến])"
+                android:textSize="17sp"
+                android:textColor="#555555"
+                android:layout_marginBottom="6dp"/>
+
+            <TextView
+                android:id="@+id/tvDateTime"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Ngày giờ: [Ngày] - [Giờ]"
+                android:textSize="17sp"
+                android:textColor="#555555"
+                android:layout_marginBottom="6dp"/>
+
+            <TextView
+                android:id="@+id/tvSelectedSeats"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Ghế đã chọn: "
+                android:textSize="17sp"
+                android:textColor="#555555"
+                android:layout_marginBottom="15dp"/>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#E0E0E0"
+                android:layout_marginBottom="15dp"/>
+
+            <TextView
+                android:id="@+id/tvTotalAmount"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Tổng số tiền: 0 đ"
+                android:textSize="26sp"
+                android:textStyle="bold"
+                android:textColor="#E91E63" /> <!-- Màu đỏ hồng nổi bật -->
+
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+    <!-- Chọn phương thức thanh toán - Sử dụng CardView để tạo hiệu ứng nổi bật -->
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:cardCornerRadius="12dp"
+        app:cardElevation="6dp"
+        android:layout_marginBottom="25dp"
+        android:backgroundTint="@android:color/white">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Chọn phương thức thanh toán:"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="#333333"
+                android:layout_marginBottom="15dp"/>
+
+            <RadioGroup
+                android:id="@+id/radioGroupPaymentMethods"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <RadioButton
+                    android:id="@+id/rbVNPay"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Thanh toán qua VNPay"
+                    android:textSize="19sp"
+                    android:paddingVertical="10dp"
+                    android:drawableStart="@drawable/ic_vnpay"
+                    android:drawablePadding="12dp"
+                    android:buttonTint="#4CAF50"
+                    android:checked="true"
+                    android:textColor="#333333"
+                    android:layout_marginBottom="8dp"/>
+
+                <RadioButton
+                    android:id="@+id/rbMomo"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Thanh toán qua Momo"
+                    android:textSize="19sp"
+                    android:paddingVertical="10dp"
+                    android:drawableStart="@drawable/ic_momo"
+                    android:drawablePadding="12dp"
+                    android:buttonTint="#F44336"
+                    android:textColor="#333333"
+                    android:layout_marginBottom="8dp"/>
+
+                <RadioButton
+                    android:id="@+id/rbZaloPay"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Thanh toán qua ZaloPay"
+                    android:textSize="19sp"
+                    android:paddingVertical="10dp"
+                    android:drawableStart="@drawable/ic_zalopay"
+                    android:drawablePadding="12dp"
+                    android:buttonTint="#2196F3"
+                    android:textColor="#333333"/>
+
+            </RadioGroup>
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+
+    <!-- Nút Xác nhận và Quay lại -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="10dp"
+        android:gravity="center">
+
+        <Button
+            android:id="@+id/btnConfirmPayment"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Xác nhận thanh toán"
+            android:backgroundTint="#4CAF50"
+            android:textColor="@android:color/white"
+            android:paddingVertical="14dp"
+            android:textSize="18sp"
+            app:cornerRadius="10dp"
+            android:layout_marginEnd="10dp"/>
+
+        <Button
+            android:id="@+id/btnBack"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Quay lại"
+            android:backgroundTint="#607D8B"
+            android:textColor="@android:color/white"
+            android:paddingVertical="14dp"
+            android:textSize="18sp"
+            app:cornerRadius="10dp"/>
+
+    </LinearLayout>
+
+</LinearLayout>

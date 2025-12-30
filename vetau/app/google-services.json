@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "148289388750",
+    "project_id": "train-preserve-ticket-8eca9",
+    "storage_bucket": "train-preserve-ticket-8eca9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:148289388750:android:b8bcba3b6a817e4313509f",
+        "android_client_info": {
+          "package_name": "com.example.train_preserve_ticket"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAPoNIQjR4qUtOMcMw2rOEjh-EZXW-Q1HQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:148289388750:android:59f1fed04f7a71e413509f",
+        "android_client_info": {
+          "package_name": "com.example.vetau"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAPoNIQjR4qUtOMcMw2rOEjh-EZXW-Q1HQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

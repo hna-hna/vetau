@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:tools="http://schemas.android.com/tools" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="20dp" android:background="@drawable/gradient_background" tools:context=".CheckoutPanelActivity">
+    <LinearLayout
+        android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="3" android:gravity="center" android:orientation="vertical">
+        <TextView
+            android:textSize="30sp" android:textColor="@color/black"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Check Out Vé "/>
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="8" android:gravity="center" android:orientation="vertical">
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent" android:layout_height="match_parent"
+            android:background="@drawable/custom_edittext" app:cardCornerRadius="30dp" app:cardElevation="20dp">
+            <LinearLayout
+                android:layout_width="match_parent" android:layout_height="match_parent"
+                android:gravity="center" android:orientation="vertical" android:layout_margin="8dp">
+                <LinearLayout
+                    android:layout_width="match_parent" android:layout_height="0dp"
+                    android:layout_weight="1" android:orientation="horizontal">
+                    <TextView
+                        android:textStyle="bold" android:textSize="24sp"
+                        android:layout_width="match_parent" android:gravity="center"
+                        android:layout_height="match_parent" android:text="Số Điện Thoại"/>
+                </LinearLayout>
+                <LinearLayout
+                    android:layout_width="match_parent" android:layout_height="0dp"
+                    android:layout_weight="1" android:orientation="horizontal">
+                    <EditText
+                        android:id="@+id/edt_tkId_cP" android:layout_width="match_parent"
+                        android:layout_height="match_parent" android:textSize="24sp" android:ems="10"
+                        android:inputType="text" android:hint="Nhập Số Điện Thoại" android:textAlignment="center"/>
+                </LinearLayout>
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp" android:layout_weight="1"
+                    android:padding="10dp" android:gravity="center">
+                    <Button
+                        android:background="@drawable/custom_button_1" android:backgroundTint="@color/green"
+                        android:textColor="@color/ivory" android:id="@+id/bt_search_cP" android:textSize="24sp"
+                        android:layout_width="match_parent" android:layout_height="match_parent"
+                        android:paddingHorizontal="40dp" android:text="Tìm Kiếm"/>
+                </LinearLayout>
+                <LinearLayout
+                    android:layout_width="match_parent" android:layout_height="0dp"
+                    android:layout_weight="1" android:gravity="center">
+                    <LinearLayout
+                        android:layout_width="0dp" android:layout_height="match_parent"
+                        android:layout_weight="1" android:gravity="center" android:padding="10dp"
+                        android:orientation="horizontal">
+                        <Button
+                            android:background="@drawable/custom_button_1" android:backgroundTint="@color/blue"
+                            android:textColor="@color/ivory" android:id="@+id/bt_back_sP"
+                            android:layout_width="match_parent" android:layout_height="match_parent"
+                            android:textSize="24sp" android:paddingHorizontal="40dp" android:text="Quay Lại"/>
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" android:orientation="vertical"/>
+</LinearLayout>
